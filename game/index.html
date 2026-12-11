@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>WHEN THE MOUNTAIN CALLS</h1>
+    <div id="regionline">Region 1/9 — Pine Gate</div>
+  </header>
+  <main>
+    <section id="mapwrap">
+      <pre id="map" aria-label="Mountain pass map"></pre>
+    </section>
+    <aside id="hud" aria-label="Adventurer panel"></aside>
+  </main>
+  <div id="encounter" style="display:none"></div>
+  <footer>
+    <span>Move: arrows / WASD / HJKL &nbsp;·&nbsp; Wait: . &nbsp;·&nbsp; Encounter: 1-4 &nbsp;·&nbsp; Restart: R &nbsp;·&nbsp; New seed: N</span>
+    <span>An original ASCII roguelike — all art drawn in code; no external art used.</span>
+  </footer>
+</div>
+<div id="endoverlay" style="display:none"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

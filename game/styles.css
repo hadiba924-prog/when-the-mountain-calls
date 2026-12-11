@@ -1,0 +1,84 @@
+/* styles.css — the look of the mountain. One job: legible ASCII on a dark slope. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #14100c;
+  color: #e8dcc0;
+  font-family: "Courier New", ui-monospace, Menlo, Consolas, monospace;
+}
+#app { max-width: 1240px; margin: 0 auto; padding: 10px 14px 14px; }
+header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #6b5636; padding-bottom: 6px; margin-bottom: 10px; }
+h1 { font-size: 20px; margin: 0; letter-spacing: 2px; color: #f2c14e; }
+#regionline { font-size: 13px; color: #c9b48a; }
+main { display: flex; gap: 14px; align-items: flex-start; }
+#mapwrap { flex: 0 0 auto; }
+#map {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.08;
+  letter-spacing: 0;
+  background: #0d0a07;
+  border: 1px solid #6b5636;
+  padding: 6px 8px;
+  color: #b9a67e;
+  white-space: pre;
+}
+#hud {
+  flex: 1 1 380px;
+  min-width: 340px;
+  background: #1c1610;
+  border: 1px solid #6b5636;
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.hud-title { color: #f2c14e; font-weight: bold; letter-spacing: 1px; border-bottom: 1px solid #6b5636; padding-bottom: 4px; margin-bottom: 6px; }
+.hud-row { margin: 2px 0; }
+.k { color: #9db3c8; font-weight: bold; }
+.hud-strip { color: #f2c14e; letter-spacing: 1px; margin: 2px 0 4px; }
+.hud-sec { color: #9db3c8; font-weight: bold; margin-top: 8px; }
+.hud-text { white-space: pre-wrap; }
+.dim { color: #a08d68; }
+.hud-alert { color: #ff9d5c; font-weight: bold; margin-top: 8px; white-space: pre-wrap; }
+.hud-log { color: #cbb98d; white-space: pre-wrap; }
+#encounter {
+  margin-top: 10px;
+  border: 2px solid #d4543a;
+  background: #241410;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.enc-title { color: #ff8a6b; font-weight: bold; font-size: 16px; }
+.enc-sub { color: #d8c49a; margin-bottom: 6px; }
+.opt { margin: 3px 0; }
+.opt-key { display: inline-block; background: #f2c14e; color: #14100c; font-weight: bold; padding: 0 7px; margin-right: 6px; }
+.enc-hint { color: #9db3c8; margin-top: 6px; }
+footer { display: flex; justify-content: space-between; gap: 12px; border-top: 2px solid #6b5636; margin-top: 8px; padding-top: 6px; font-size: 12px; color: #a08d68; }
+#endoverlay {
+  position: fixed; inset: 0; background: rgba(10, 7, 4, 0.88);
+  display: flex; align-items: center; justify-content: center; z-index: 10;
+}
+.end-box { max-width: 760px; background: #1c1610; border: 3px solid #f2c14e; padding: 28px 34px; text-align: center; }
+.end-title { color: #f2c14e; font-size: 26px; font-weight: bold; letter-spacing: 2px; margin-bottom: 12px; }
+.end-outcome { font-size: 16px; line-height: 1.6; margin-bottom: 14px; }
+.end-stats { color: #9db3c8; font-size: 14px; margin-bottom: 16px; }
+.end-credits { color: #a08d68; font-size: 13px; border-top: 1px solid #6b5636; padding-top: 12px; }
+
+/* Map tile colours */
+.t-wall { color: #6e5a3e; }
+.t-floor { color: #8d7c5c; }
+.t-scree { color: #7a6a4a; }
+.t-water { color: #5fa8c8; }
+.t-ice { color: #a8e0e8; }
+.t-thicket { color: #7fae62; }
+.t-bridge { color: #c89a5a; }
+.t-dark { color: #8a6fc8; }
+.t-rockfall { color: #9a8a72; }
+.t-item { color: #ffd94e; font-weight: bold; }
+.t-relic { color: #ffd94e; font-weight: bold; }
+.t-shrine { color: #e8b4e0; font-weight: bold; }
+.t-gate { color: #f2c14e; font-weight: bold; }
+.t-foe { color: #ff6b4a; font-weight: bold; }
+.t-beast { color: #ff3b30; font-weight: bold; }
+.t-player { color: #ffffff; font-weight: bold; background: #3a2c14; }
